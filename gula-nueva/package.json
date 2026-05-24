@@ -1,0 +1,14 @@
+{
+  "name": "gula-finanzas",
+  "version": "2.0.0",
+  "description": "Gula Dark Kitchen - Sistema Financiero con IA",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2",
+    "sql.js": "^1.10.2",
+    "@google/generative-ai": "^0.21.0"
+  },
+  "engines": { "node": ">=18.0.0" }
+}
